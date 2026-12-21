@@ -1,0 +1,447 @@
+{
+ "opis": "Rejestr składów serii i koron. Zasady i kontrola: kontrola_serii.py.",
+ "serie": [
+  {
+   "nazwa": "Korona Polskich Półmaratonów",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://polmaratonwarszawski.com/pl/aktualnosci/korona-polmaratonow/",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "Organizator: PSB. Min. 5 z 10. Lista na kolejny rok ogłaszana w połowie grudnia. Wałbrzych i Piła NIE należą w 2027.",
+   "biegi": [
+    {
+     "nazwa": "Półmaraton Warszawski",
+     "id": [
+      "polmaraton-warszawski"
+     ]
+    },
+    {
+     "nazwa": "Półmaraton Ślężański (Sobótka)",
+     "id": [
+      "polmaraton-slezanski-2027"
+     ]
+    },
+    {
+     "nazwa": "PKO Poznań Półmaraton",
+     "id": [
+      "poznan-polmaraton"
+     ]
+    },
+    {
+     "nazwa": "PKO Białystok Półmaraton",
+     "id": [
+      "bialystok-polmaraton"
+     ]
+    },
+    {
+     "nazwa": "Nocny Wrocław Półmaraton",
+     "id": [
+      "nocny-wroclaw-polmaraton"
+     ]
+    },
+    {
+     "nazwa": "HUNTERS Grodziski Półmaraton „Słowaka”",
+     "id": [
+      "hunters-grodziski-polmaraton-slowaka-2027"
+     ]
+    },
+    {
+     "nazwa": "PKO Półmaraton Szczecin",
+     "id": [
+      "pko-polmaraton-szczecin-2027"
+     ]
+    },
+    {
+     "nazwa": "Gniezno Półmaraton Lechitów",
+     "id": [
+      "bieg-lechitow-gniezno-2027"
+     ]
+    },
+    {
+     "nazwa": "PSG GARMIN Półmaraton Gdańsk",
+     "id": [
+      "polmaraton-gdansk-2027"
+     ]
+    },
+    {
+     "nazwa": "Cracovia Półmaraton Królewski",
+     "id": [
+      "krolewski-polmaraton"
+     ]
+    }
+   ]
+  },
+  {
+   "nazwa": "Korona Maratonów Polskich",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://psb-biegi.com.pl/wp-content/uploads/2026/02/PSB-Pila-Regulamin-KPM-2026-2027-AKtualny.pdf",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "Oficjalna nazwa: Korona Polskich Maratonów 2026/2027 (PSB). Min. 3 z 5. Kraków, Warszawa, Poznań NIE należą.",
+   "biegi": [
+    {
+     "nazwa": "DOZ Maraton Łódź",
+     "id": [
+      "doz-maraton-lodz"
+     ]
+    },
+    {
+     "nazwa": "ENERGA Gdańsk Maraton",
+     "id": [
+      "energa-maraton-gdansk-2027"
+     ]
+    },
+    {
+     "nazwa": "Silesia Marathon",
+     "id": [
+      "silesia-marathon"
+     ]
+    },
+    {
+     "nazwa": "Maraton Dębno",
+     "id": [
+      "maraton-debno"
+     ]
+    },
+    {
+     "nazwa": "Toruń Maraton",
+     "id": [
+      "trylogia-torunia-final-2027"
+     ]
+    }
+   ]
+  },
+  {
+   "nazwa": "Korona Półmaratonów Pomorza",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+   ],
+   "zrodlo": "https://dts.pomorskie.eu/wp-content/uploads/2026/01/Regulamin-Korona-Polmaratonow-Pomorza-2026-2030-B.pdf",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "",
+   "biegi": [
+    {
+     "nazwa": "Półmaraton Pruszcz Gdański",
+     "id": []
+    },
+    {
+     "nazwa": "Cartusia Półmaraton",
+     "id": []
+    },
+    {
+     "nazwa": "PKO Gdynia Półmaraton",
+     "id": [
+      "gdynia-polmaraton"
+     ]
+    },
+    {
+     "nazwa": "Półmaraton Gdańsk",
+     "id": [
+      "polmaraton-gdansk-2027"
+     ]
+    },
+    {
+     "nazwa": "Półmaraton Ziemi Puckiej",
+     "id": []
+    },
+    {
+     "nazwa": "Nadwiślański Bieg Szlakiem Doliny Dolnej Wisły lub Sopot Półmaraton",
+     "id": []
+    }
+   ]
+  },
+  {
+   "nazwa": "Korona Śląskich Półmaratonów",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2026
+   ],
+   "zrodlo": "https://www.pkokoronaslaska.pl/",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "Skład na 2027 nieogłoszony. Lista 2026 (4 z 6 biegów) niepełna w tym rejestrze — uzupełnić z regulaminu, gdy pojawi się edycja 2027.",
+   "biegi": [
+    {
+     "nazwa": "PKO Rybnicki Półmaraton Księżycowy",
+     "id": []
+    },
+    {
+     "nazwa": "PKO Półmaraton Dookoła Jeziora Żywieckiego",
+     "id": []
+    },
+    {
+     "nazwa": "PKO Piekarski Półmaraton",
+     "id": []
+    }
+   ]
+  },
+  {
+   "nazwa": "Złota Seria 42",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://zlotaseria.pl/wp-content/uploads/2025/04/Regulamin_Zlota_Seria_42-OST.docx-3.pdf",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "Stały skład trzech corocznych maratonów.",
+   "biegi": [
+    {
+     "nazwa": "Cracovia Maraton",
+     "id": [
+      "cracovia-maraton"
+     ]
+    },
+    {
+     "nazwa": "Maraton Warszawski",
+     "id": [
+      "maraton-warszawski"
+     ]
+    },
+    {
+     "nazwa": "Poznań Maraton",
+     "id": [
+      "poznan-maraton"
+     ]
+    }
+   ]
+  },
+  {
+   "nazwa": "Królewska Triada Biegowa",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://cracoviamaraton.pl/krolewska-triada-biegowa-2027-krakow-w-biegu-sztuka-w-ruchu",
+   "checked": "2026-12-21",
+   "proba": "2026-12-21",
+   "uwagi": "",
+   "biegi": [
+    {
+     "nazwa": "Cracovia Maraton",
+     "id": [
+      "cracovia-maraton"
+     ]
+    },
+    {
+     "nazwa": "Bieg Trzech Kopców (19.09.2027)",
+     "id": []
+    },
+    {
+     "nazwa": "Cracovia Półmaraton Królewski",
+     "id": [
+      "krolewski-polmaraton"
+     ]
+    }
+   ]
+  },
+  {
+   "nazwa": "City Trail",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Tychów",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "#biegiemwlas",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Lublina",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Warta Challenge",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Garmin Ultra Race",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Biegowe Grand Prix Rybnika",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Krakowa w Biegach Górskich",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Warszawy – Las Kabacki",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Stargardu",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Poznańska Triada Biegowa",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Grand Prix Trójmiasta",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Zimowy Maraton na Raty",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Punkty ITRA",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "Wrocławska Dycha CZTERY PORY ROKU",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "UTMB World Series",
+   "typ": "korona",
+   "co_ile_dni": 14,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  },
+  {
+   "nazwa": "XRUN",
+   "typ": "cykl",
+   "co_ile_dni": 45,
+   "lata": null,
+   "zrodlo": "",
+   "checked": null,
+   "proba": null,
+   "uwagi": "",
+   "biegi": null
+  }
+ ]
+}
