@@ -260,11 +260,14 @@
    "nazwa": "City Trail",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://citytrail.pl/strony/stat/id/8/regulamin-bieg-glowny",
+   "checked": "2026-12-22",
+   "proba": "2026-12-22",
+   "uwagi": "Grand Prix CITY TRAIL z Fundacją Lotto 2026/2027, 10.10.2026–4.04.2027: 7 miast × 4 biegi, przełaj 5 km, start 11:00; medal za min. 3 z 4 biegów. Daty biegów w bazie zgodne z kalendarzem organizatora.",
    "biegi": null
   },
   {
@@ -285,8 +288,8 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-22",
+   "uwagi": "Brak ogłoszonego cyklu na 2027 (sprawdzono 22.12.2026).",
    "biegi": null
   },
   {
@@ -326,11 +329,13 @@
    "nazwa": "Biegowe Grand Prix Rybnika",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
+   "lata": [
+    2026
+   ],
+   "zrodlo": "https://mosir.rybnik.pl/fileadmin/user_files/2025/Grudzien/Regulamin_9._Biegowego_Grand_Prix_Rybnika_2026.pdf",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-22",
+   "uwagi": "Regulamin 9. BGP Rybnika obejmuje tylko sezon 2026 (Bieg Wiosny, Półmaraton Księżycowy, Kamień Extreme, Bieg Barbórkowy 6.12). Skład na 2027 nieogłoszony.",
    "biegi": null
   },
   {
@@ -425,12 +430,21 @@
    "nazwa": "UTMB World Series",
    "typ": "korona",
    "co_ile_dni": 14,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
-   "biegi": null
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://utmb.world/news/new-event-pieniny",
+   "checked": "2026-12-22",
+   "proba": "2026-12-22",
+   "uwagi": "Komunikat UTMB: Pieniny by UTMB (Szczawnica) dołącza do UTMB World Series od 2027, edycja 22–25.04.2027, 8 tras od 6,8 do 137 km. Kalendarz UTMB 2027 dla Europy nie zawiera innych wydarzeń w Polsce.",
+   "biegi": [
+    {
+     "nazwa": "Pieniny by UTMB",
+     "id": [
+      "pieniny-ultra-trail-2027"
+     ]
+    }
+   ]
   },
   {
    "nazwa": "XRUN",
@@ -447,13 +461,13 @@
  "poszukiwania": [
   {
    "temat": "województwo dolnośląskie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2026-12-22",
+   "wynik": "nic nowego: znaleziono tylko cykl Półmaratony Dolnośląskie 2024 (bez składu na 2027) i Świdnickie Biegi Parkowe GP (bez strony 2027)"
   },
   {
    "temat": "korony ogólnopolskie (maratony, półmaratony, 10 km, 5 km)",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2026-12-22",
+   "wynik": "nic nowego: wyniki to serie już w rejestrze (Korona Maratonów Polskich, Złota Seria 42, Korona Półmaratonów Pomorza)"
   },
   {
    "temat": "województwo kujawsko-pomorskie: korony, Grand Prix, ligi biegowe",
@@ -561,7 +575,19 @@
    "nazwa": "Korona Półmaratonów Dolnośląskich",
    "skad": "regulamin 2026 wymieniony na polmaratonslezanski.pl; trzeba sprawdzić skład na 2027",
    "dodano": "2026-12-22",
-   "proba": null
+   "proba": "2026-12-22"
+  },
+  {
+   "nazwa": "Świdnickie Biegi Parkowe Grand Prix",
+   "skad": "running.life: organizatorzy Świdnicka Grupa Biegowa i Świdnicki OSiR, edycje 27.09 i 6.12.2026; strony organizatora z 2027 nie znaleziono",
+   "dodano": "2026-12-22",
+   "proba": "2026-12-22"
+  },
+  {
+   "nazwa": "Janosik Race Series",
+   "skad": "regulamin Kazimierz Dolny Race 2026 wymienia przynależność; skład na 2027 niepotwierdzony",
+   "dodano": "2026-12-22",
+   "proba": "2026-12-22"
   }
  ]
 }
