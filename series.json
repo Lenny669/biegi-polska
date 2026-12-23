@@ -299,8 +299,8 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-23",
+   "uwagi": "Regulamin na 2026 (5 biegów, ostatni Szybka Piątka 29.11.2026); skład na 2027 jeszcze nieogłoszony.",
    "biegi": null
   },
   {
@@ -321,7 +321,7 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
+   "proba": "2026-12-23",
    "uwagi": "",
    "biegi": null
   },
@@ -342,11 +342,14 @@
    "nazwa": "Grand Prix Krakowa w Biegach Górskich",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://krakowbiega.pl/",
+   "checked": "2026-12-23",
+   "proba": "2026-12-23",
+   "uwagi": "XV edycja (sezon 2026/27): Wielkie Otwarcie 24-25.10.2026, Bieg Mikołajkowy 5-6.12.2026, Bieg Noworoczny 9-10.01.2027, Bieg Karnawałowy 6-7.02.2027, Wielki Finał 6-7.03.2027 (wg strony organizatora).",
    "biegi": null
   },
   {
@@ -367,7 +370,7 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
+   "proba": "2026-12-23",
    "uwagi": "",
    "biegi": null
   },
