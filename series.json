@@ -277,8 +277,8 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-25",
+   "uwagi": "25.12: skład na 2027 nieogłoszony (dostępne tylko edycje 2026: 15.02, 29.03, 26.04, 22.11, 29.11, 13.12 w Paprocanach; oficjalna strona spla.com.pl).",
    "biegi": null
   },
   {
@@ -359,8 +359,8 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-25",
+   "uwagi": "25.12: nie znaleziono otwartego regulaminu na 2027.",
    "biegi": null
   },
   {
@@ -381,19 +381,21 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2026-12-25",
+   "uwagi": "25.12: nie znaleziono otwartego regulaminu na 2027.",
    "biegi": null
   },
   {
    "nazwa": "Grand Prix Trójmiasta",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://elektronicznezapisy.pl/download/81P4E8n9x0F0o1v727Y2s9w2j0U0g9P9/open",
+   "checked": "2026-12-25",
+   "proba": "2026-12-25",
+   "uwagi": "Regulamin GP Trójmiasta 2027 (organizator The North Event): 3 imprezy — 06.01.2027 Gdańsk (Bieg 3 Króli), 14.02.2027 Sopot i 07.03.2027 Gdynia (te dwie daty „do potwierdzenia”, nie dodane do bazy). Klasyfikacja: start w min. 3 zawodach, suma czasów.",
    "biegi": null
   },
   {
