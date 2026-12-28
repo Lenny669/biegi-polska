@@ -175,8 +175,8 @@
    ],
    "zrodlo": "https://www.pkokoronaslaska.pl/",
    "checked": "2026-12-21",
-   "proba": "2026-12-21",
-   "uwagi": "Skład na 2027 nieogłoszony. Lista 2026 (4 z 6 biegów) niepełna w tym rejestrze — uzupełnić z regulaminu, gdy pojawi się edycja 2027.",
+   "proba": "2026-12-28",
+   "uwagi": "Skład na 2027 nieogłoszony. Lista 2026 (4 z 6 biegów) niepełna w tym rejestrze — uzupełnić z regulaminu, gdy pojawi się edycja 2027. Sprawdzono 28.12.2026: brak regulaminu 2027.",
    "biegi": [
     {
      "nazwa": "PKO Rybnicki Półmaraton Księżycowy",
@@ -288,7 +288,7 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": "2026-12-22",
+   "proba": "2026-12-28",
    "uwagi": "Brak ogłoszonego cyklu na 2027 (sprawdzono 22.12.2026).",
    "biegi": null
   },
@@ -321,8 +321,8 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": "2026-12-23",
-   "uwagi": "",
+   "proba": "2026-12-28",
+   "uwagi": "Brak oficjalnej strony z terminarzem 2027 (sprawdzono 28.12.2026: tylko agregatory i ITRA za 2026).",
    "biegi": null
   },
   {
@@ -334,7 +334,7 @@
    ],
    "zrodlo": "https://mosir.rybnik.pl/fileadmin/user_files/2025/Grudzien/Regulamin_9._Biegowego_Grand_Prix_Rybnika_2026.pdf",
    "checked": null,
-   "proba": "2026-12-22",
+   "proba": "2026-12-28",
    "uwagi": "Regulamin 9. BGP Rybnika obejmuje tylko sezon 2026 (Bieg Wiosny, Półmaraton Księżycowy, Kamień Extreme, Bieg Barbórkowy 6.12). Skład na 2027 nieogłoszony.",
    "biegi": null
   },
@@ -476,13 +476,13 @@
   },
   {
    "temat": "województwo kujawsko-pomorskie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2026-12-28",
+   "wynik": "znaleziono Grand Prix Województwa Kujawsko-Pomorskiego w Biegach Długich (10 biegów po 10 km) — regulamin tylko na 2026, dodano do kandydatów"
   },
   {
    "temat": "cykle i ligi biegów górskich",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2026-12-28",
+   "wynik": "nic nowego: tylko serie już w rejestrze (Grand Prix Krakowa w Biegach Górskich, XRUN)"
   },
   {
    "temat": "województwo lubelskie: korony, Grand Prix, ligi biegowe",
@@ -580,7 +580,7 @@
    "nazwa": "Korona Półmaratonów Dolnośląskich",
    "skad": "regulamin 2026 wymieniony na polmaratonslezanski.pl; trzeba sprawdzić skład na 2027",
    "dodano": "2026-12-22",
-   "proba": "2026-12-22"
+   "proba": "2026-12-28"
   },
   {
    "nazwa": "Świdnickie Biegi Parkowe Grand Prix",
@@ -593,6 +593,12 @@
    "skad": "regulamin Kazimierz Dolny Race 2026 wymienia przynależność; skład na 2027 niepotwierdzony",
    "dodano": "2026-12-22",
    "proba": "2026-12-22"
+  },
+  {
+   "nazwa": "Grand Prix Województwa Kujawsko-Pomorskiego w Biegach Długich",
+   "skad": "regulamin 2026 na kujawsko-pomorskie.pl (10 biegów po 10 km); skład na 2027 nieogłoszony",
+   "dodano": "2026-12-28",
+   "proba": "2026-12-28"
   }
  ]
 }
