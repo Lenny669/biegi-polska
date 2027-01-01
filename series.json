@@ -9,8 +9,8 @@
     2027
    ],
    "zrodlo": "https://polmaratonwarszawski.com/pl/aktualnosci/korona-polmaratonow/",
-   "checked": "2026-12-21",
-   "proba": "2026-12-21",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
    "uwagi": "Organizator: PSB. Min. 5 z 10. Lista na kolejny rok ogłaszana w połowie grudnia. Wałbrzych i Piła NIE należą w 2027.",
    "biegi": [
     {
@@ -84,9 +84,9 @@
     2027
    ],
    "zrodlo": "https://psb-biegi.com.pl/wp-content/uploads/2026/02/PSB-Pila-Regulamin-KPM-2026-2027-AKtualny.pdf",
-   "checked": "2026-12-21",
-   "proba": "2026-12-21",
-   "uwagi": "Oficjalna nazwa: Korona Polskich Maratonów 2026/2027 (PSB). Min. 3 z 5. Kraków, Warszawa, Poznań NIE należą.",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Oficjalna nazwa: Korona Polskich Maratonów 2026/2027 (PSB). Min. 3 z 5. Kraków, Warszawa, Poznań NIE należą. [1.01.2027: regulamin 2026/2027 bez dat; Maraton Dębno wg kalendarza gminy 4.04.2027.]",
    "biegi": [
     {
      "nazwa": "DOZ Maraton Łódź",
@@ -132,17 +132,21 @@
     2030
    ],
    "zrodlo": "https://dts.pomorskie.eu/wp-content/uploads/2026/01/Regulamin-Korona-Polmaratonow-Pomorza-2026-2030-B.pdf",
-   "checked": "2026-12-21",
-   "proba": "2026-12-21",
-   "uwagi": "",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Regulamin 2026–2030 potwierdza skład; daty 2027 Ziemi Puckiej (17.10) i Sopotu (24.10) z wyszukiwania, bez strony organizatora.",
    "biegi": [
     {
      "nazwa": "Półmaraton Pruszcz Gdański",
-     "id": []
+     "id": [
+      "polmaraton-pruszcz-gdanski-2027"
+     ]
     },
     {
      "nazwa": "Cartusia Półmaraton",
-     "id": []
+     "id": [
+      "cartusia-polmaraton-2027"
+     ]
     },
     {
      "nazwa": "PKO Gdynia Półmaraton",
@@ -175,8 +179,8 @@
    ],
    "zrodlo": "https://www.pkokoronaslaska.pl/",
    "checked": "2026-12-21",
-   "proba": "2026-12-28",
-   "uwagi": "Skład na 2027 nieogłoszony. Lista 2026 (4 z 6 biegów) niepełna w tym rejestrze — uzupełnić z regulaminu, gdy pojawi się edycja 2027. Sprawdzono 28.12.2026: brak regulaminu 2027.",
+   "proba": "2027-01-01",
+   "uwagi": "1.01.2027: pkokoronaslaska.pl pokazuje tylko wyniki 2026; skład 2027 niepotwierdzony.",
    "biegi": [
     {
      "nazwa": "PKO Rybnicki Półmaraton Księżycowy",
@@ -202,8 +206,8 @@
    ],
    "zrodlo": "https://zlotaseria.pl/wp-content/uploads/2025/04/Regulamin_Zlota_Seria_42-OST.docx-3.pdf",
    "checked": "2026-12-21",
-   "proba": "2026-12-21",
-   "uwagi": "Stały skład trzech corocznych maratonów.",
+   "proba": "2027-01-01",
+   "uwagi": "1.01.2027: zlotaseria.pl — regulamin z 2026, bez dat 2027; skład 2027 niepotwierdzony (potwierdzona tylko data Cracovia Maraton 18.04.2027).",
    "biegi": [
     {
      "nazwa": "Cracovia Maraton",
@@ -234,8 +238,8 @@
     2027
    ],
    "zrodlo": "https://cracoviamaraton.pl/krolewska-triada-biegowa-2027-krakow-w-biegu-sztuka-w-ruchu",
-   "checked": "2026-12-21",
-   "proba": "2026-12-21",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
    "uwagi": "",
    "biegi": [
     {
@@ -246,7 +250,9 @@
     },
     {
      "nazwa": "Bieg Trzech Kopców (19.09.2027)",
-     "id": []
+     "id": [
+      "bieg-trzech-kopcow-2027"
+     ]
     },
     {
      "nazwa": "Cracovia Półmaraton Królewski",
@@ -307,11 +313,14 @@
    "nazwa": "Warta Challenge",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2026,
+    2027
+   ],
+   "zrodlo": "https://panel.maratonczykpomiarczasu.pl/warta-challenge-walentynkowy-2027",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Sezon 2026–2027: 5.12.2026, 2.01, 6.02 i 6.03.2027 (strona zapisów biegu, wartachallenge.com niedostępna).",
    "biegi": null
   },
   {
@@ -378,11 +387,13 @@
    "nazwa": "Poznańska Triada Biegowa",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": "2026-12-25",
-   "uwagi": "25.12: nie znaleziono otwartego regulaminu na 2027.",
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Strona Poznańskiego Biegu Noworocznego 2027 zawiera sekcję „Medale Poznańskiej Triady Biegowej 2027”; pełnego składu nie potwierdzono.",
    "biegi": null
   },
   {
@@ -402,11 +413,13 @@
    "nazwa": "Zimowy Maraton na Raty",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://www.zmierzymyczas.pl/2664/xix-jelczansko-olawski-toyota-zimowy-maraton-na-raty.html",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "XIX edycja: 7 etapów 10.01–28.02.2027 (zmierzymyczas.pl).",
    "biegi": null
   },
   {
@@ -416,19 +429,21 @@
    "lata": null,
    "zrodlo": "",
    "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "proba": "2027-01-01",
+   "uwagi": "1.01.2027: to system punktów przyznawany biegom osobno, nie seria z jednym organizatorem — brak wspólnego źródła składu.",
    "biegi": null
   },
   {
    "nazwa": "Wrocławska Dycha CZTERY PORY ROKU",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://online.datasport.pl/logos/reg7718.pdf",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Regulamin 2027 (datasport): 14.02, 4.04, 20.06, 26.09.",
    "biegi": null
   },
   {
@@ -439,9 +454,9 @@
     2027
    ],
    "zrodlo": "https://utmb.world/news/new-event-pieniny",
-   "checked": "2026-12-22",
-   "proba": "2026-12-22",
-   "uwagi": "Komunikat UTMB: Pieniny by UTMB (Szczawnica) dołącza do UTMB World Series od 2027, edycja 22–25.04.2027, 8 tras od 6,8 do 137 km. Kalendarz UTMB 2027 dla Europy nie zawiera innych wydarzeń w Polsce.",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "1.01.2027: komunikat UTMB potwierdza Pieniny by UTMB (22–25.04.2027); pełna lista polskich wydarzeń nieotwarta.",
    "biegi": [
     {
      "nazwa": "Pieniny by UTMB",
@@ -455,11 +470,13 @@
    "nazwa": "XRUN",
    "typ": "cykl",
    "co_ile_dni": 45,
-   "lata": null,
-   "zrodlo": "",
-   "checked": null,
-   "proba": null,
-   "uwagi": "",
+   "lata": [
+    2027
+   ],
+   "zrodlo": "https://xrun.pl",
+   "checked": "2027-01-01",
+   "proba": "2027-01-01",
+   "uwagi": "Regulamin i strona xrun.pl 2027: Tajemnicze Kopce 7.03, Muszyna 11.04, Wyspowy 16.05, Szczyrk 20.06, Ucieczka św. Kingi 25.07, Vistula Trail 12.09.",
    "biegi": null
   }
  ],
@@ -486,43 +503,43 @@
   },
   {
    "temat": "województwo lubelskie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "nic nowego: regulamin Grand Prix Lublina dotyczy 2026 (seria w rejestrze)"
   },
   {
    "temat": "cykle ultra i trail",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "nic nowego: tylko pojedyncze imprezy (Gdynia Ultra Way Winter Race) i agregatory"
   },
   {
    "temat": "województwo lubuskie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "kandydat: GP Powiatu Świebodzińskiego (strona nieotwarta)"
   },
   {
    "temat": "zimowe cykle przełajowe i „maratony na raty”",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "nic nowego: Zimowy Maraton na Raty już w rejestrze, skład 2027 potwierdzony"
   },
   {
    "temat": "województwo łódzkie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "nic nowego: tylko turniej drużynowy „4 Pory Sportu w Łódzkiem” (2025)"
   },
   {
    "temat": "ligi i cykle ogólnopolskie w wielu miastach",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "nic nowego; kandydat: Biegowe Perły Mazowsza (3 półmaratony), Warta Challenge już w rejestrze"
   },
   {
    "temat": "województwo małopolskie: korony, Grand Prix, ligi biegowe",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "kandydat: Biegowe GP Powiatu Oświęcimskiego (2026)"
   },
   {
    "temat": "cykle biegów nocnych i triady miejskie",
-   "ostatnio": null,
-   "wynik": ""
+   "ostatnio": "2027-01-01",
+   "wynik": "kandydat: Warta Challenge Night Express; Nocny Wrocław Półmaraton 12.06.2027 bez serii"
   },
   {
    "temat": "województwo mazowieckie: korony, Grand Prix, ligi biegowe",
@@ -580,25 +597,55 @@
    "nazwa": "Korona Półmaratonów Dolnośląskich",
    "skad": "regulamin 2026 wymieniony na polmaratonslezanski.pl; trzeba sprawdzić skład na 2027",
    "dodano": "2026-12-22",
-   "proba": "2026-12-28"
+   "proba": "2027-01-01"
   },
   {
    "nazwa": "Świdnickie Biegi Parkowe Grand Prix",
    "skad": "running.life: organizatorzy Świdnicka Grupa Biegowa i Świdnicki OSiR, edycje 27.09 i 6.12.2026; strony organizatora z 2027 nie znaleziono",
    "dodano": "2026-12-22",
-   "proba": "2026-12-22"
+   "proba": "2027-01-01"
   },
   {
    "nazwa": "Janosik Race Series",
-   "skad": "regulamin Kazimierz Dolny Race 2026 wymienia przynależność; skład na 2027 niepotwierdzony",
+   "skad": "regulamin Kazimierz Dolny Race 2026 wymienia przynależność; skład na 2027 niepotwierdzony; strona główna 1.01.2027 podaje Kazimierz Dolny Race 17.04, Roztocze Ultra Race 15.05, Janosik Ultra Race 11.09, ale regulamin ligi dotyczy sezonu 2026",
    "dodano": "2026-12-22",
-   "proba": "2026-12-22"
+   "proba": "2027-01-01"
   },
   {
    "nazwa": "Grand Prix Województwa Kujawsko-Pomorskiego w Biegach Długich",
    "skad": "regulamin 2026 na kujawsko-pomorskie.pl (10 biegów po 10 km); skład na 2027 nieogłoszony",
    "dodano": "2026-12-28",
-   "proba": "2026-12-28"
+   "proba": "2027-01-01"
+  },
+  {
+   "nazwa": "Biegowe Perły Mazowsza",
+   "skad": "polmaratonraszyn.pl: cykl 3 półmaratonów 2027 (Raszyn 17.04, Piaseczno 19.06, Błonie 21.08); regulamin klasyfikacji nieotwarty",
+   "dodano": "2027-01-01",
+   "proba": "2027-01-01"
+  },
+  {
+   "nazwa": "Warta Challenge Night Express (Nocny Bieg Kupały)",
+   "skad": "wyszukiwanie 1.01.2027; brak składu 2027",
+   "dodano": "2027-01-01",
+   "proba": "2027-01-01"
+  },
+  {
+   "nazwa": "Grand Prix Powiatu Świebodzińskiego",
+   "skad": "wyszukiwanie 1.01.2027; strona nieotwarta (ROBOTS_UNREACHABLE)",
+   "dodano": "2027-01-01",
+   "proba": "2027-01-01"
+  },
+  {
+   "nazwa": "Biegowe Grand Prix Powiatu Oświęcimskiego",
+   "skad": "regulamin 2026; skład 2027 nieogłoszony",
+   "dodano": "2027-01-01",
+   "proba": "2027-01-01"
+  },
+  {
+   "nazwa": "Biegaj z Nami (powiat pilski)",
+   "skad": "wyszukiwanie 1.01.2027; brak składu 2027",
+   "dodano": "2027-01-01",
+   "proba": "2027-01-01"
   }
  ]
 }
